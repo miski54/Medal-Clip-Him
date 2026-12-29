@@ -73,7 +73,7 @@
  [],
  False,
  False,
- 1798556581,
+ 1798556913,
  [('run.exe',
    'C:\\Users\\Korisnik\\Documents\\Medal-clip-him\\.venv\\Lib\\site-packages\\PyInstaller\\bootloader\\Windows-64bit-intel\\run.exe',
    'EXECUTABLE')],

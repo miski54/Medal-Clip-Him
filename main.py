@@ -4,8 +4,8 @@ import ctypes
 import time
 import subprocess
 
-# For opening medal
-pathToMedal = r"C:\Users\Korisnik\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Medal.lnk"
+# For opening medal add your file path to the medal exe or link
+pathToMedal = r""
 
 # For key press
 user32 = ctypes.windll.user32
