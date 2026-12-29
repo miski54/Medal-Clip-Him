@@ -218,7 +218,7 @@ def main():
                     speak("Cliped that")
                     print("Cliped that")
 
-            # Error handeling
+            # Error handling
             except sr.UnknownValueError:
                 recognizer = sr.Recognizer()
                 continue
