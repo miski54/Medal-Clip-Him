@@ -177,7 +177,7 @@ def main():
     commandsThatAgain = ["medal clip that again", "metal clip that again", "meadow cliff that again", "meadow clip that again",
                     "mega clip that again", "mega cliff that again", "motel club dad again", "motoclub again", "moto club again",
                     "normative clip that again", "miracle of that again", "motor clip again", "metal clipping again",
-                    "metal club dot again", "no clip that again", "that again", "clip that again"]
+                    "metal club dot again", "no clip that again", "that again", "clip that again", "metal cliff him again", "meadow clifton again"]
 
     print("The program ran")
     # Runs voice engine
