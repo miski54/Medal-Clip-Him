@@ -5,7 +5,7 @@ import time
 import subprocess
 
 # For opening medal add your file path to the medal exe or link
-pathToMedal = r""
+pathToMedal = r"C:\Users\Korisnik\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Medal.lnk"
 
 # For key press
 user32 = ctypes.windll.user32
@@ -118,7 +118,7 @@ else:
 
 
 # Say something
-def speak():
+def speak(message):
     engine = pyttsx3.init()
 
     engine.setProperty('rate', 125)
@@ -129,7 +129,7 @@ def speak():
     # voices[0] is male voice while voices[1] is female voice. Change if needed.
     engine.setProperty('voice', voices[0].id)
     
-    engine.say("Cliped him!")
+    engine.say(message)
     engine.runAndWait()
     engine.stop()
 
@@ -199,15 +199,24 @@ def main():
                 print(f"Recognized: {text}")
 
                 # If key word/words said, click mouse button 4
-                if text in commandsHim or text in commandsThat or text in commandsHimAgain or text in commandsThatAgain:
+                if text in commandsHim or text in commandsHimAgain:
                     if clipKeyChoice == 0:
                         click_xbutton(XBUTTON)
                     else:
                         tap_key(VK_F8)
                         # For key combinations. Change if needed
                         # tap_combo([VK_CONTROL, VK_SHIFT, VK_F12])
-                    speak()
+                    speak("Cliped him")
                     print("Cliped him")
+                elif text in commandsThat or text in commandsThatAgain:
+                    if clipKeyChoice == 0:
+                        click_xbutton(XBUTTON)
+                    else:
+                        tap_key(VK_F8)
+                        # For key combinations. Change if needed
+                        # tap_combo([VK_CONTROL, VK_SHIFT, VK_F12])
+                    speak("Cliped that")
+                    print("Cliped that")
 
             # Error handeling
             except sr.UnknownValueError:
