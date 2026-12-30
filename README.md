@@ -1,5 +1,5 @@
 # Medal-Clip-That
-Medal-Clip-That is a python script that clips your gameplay when saying "Medal clip him". It listenes for sentences from your microphone and if the picked up sentence is in a list of sentences, it will press a key that the user sets for cliping with Medal.
+Medal-Clip-That is a python script that clips your gameplay when saying "Medal clip that". It listenes for sentences from your microphone and if the picked up sentence is in a list of sentences, it will press a key that the user sets for cliping with Medal.
 
 ## Python version
 The script was built using Python `3.13.17`.
